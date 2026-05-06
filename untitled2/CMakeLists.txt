@@ -1,0 +1,9 @@
+cmake_minimum_required(VERSION 4.1)
+project(untitled2 C)
+
+set(CMAKE_C_STANDARD 11)
+
+add_executable(untitled2 main.c
+        lojistik.h
+        graf.c
+        hash.c)
